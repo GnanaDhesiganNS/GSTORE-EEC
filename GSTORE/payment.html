@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Game Payment</title>
+
+    <style>
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f1f1;
+            text-align: center;
+        }
+
+        .payment {
+            background-color: white;
+            width: 350px;
+            margin: 80px auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input, select {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            background-color: black;
+            color: white;
+            padding: 12px;
+            width: 95%;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="payment">
+
+        <h2>Game Payment</h2> 
+        <br>
+
+        <form onsubmit="pay(event)">
+
+            <input type="text" placeholder="Enter your name" required>
+
+            <input type="email" placeholder="Enter your email" required>
+
+            <select required>
+                <option value="">Select Payment Method</option>
+                <option>UPI</option>
+                <option>Credit Card</option>
+                <option>Debit Card</option>
+                <option>Net Banking</option>
+            </select>
+
+            <button type="submit">Pay Now</button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script>
+
+        function pay(event) {
+            event.preventDefault();
+
+            document.getElementById("message").innerHTML =
+                "Payment Successful! Thank You.";
+
+        }
+
+    </script>
+
+</body>
+</html>
